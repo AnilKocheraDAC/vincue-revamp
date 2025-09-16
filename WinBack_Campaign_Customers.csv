@@ -1,0 +1,8 @@
+Name,Phone,Vehicle,Purchase_Date,Last_Contact,Equity_Value,Readiness_Score,Notes
+Mike Wilson,+1234567890,2019 Toyota Camry,2019-03-15,2023-12-01,4500,0.8,Previous customer - high engagement
+Sarah Johnson,+1987654321,2020 Buick Enclave,2020-07-22,2024-01-15,6200,0.7,Service customer - good relationship
+John Smith,+1555123456,2018 GMC Sierra,2018-09-10,2023-10-05,5800,0.9,Loyal customer - ready to upgrade
+Lisa Davis,+1555987654,2021 Honda Accord,2021-11-20,2024-02-01,3200,0.6,Recent purchase - moderate interest
+Robert Brown,+1555444777,2017 Ford F-150,2017-06-30,2023-08-15,7500,0.85,High equity - excellent candidate
+Emma Wilson,+1555222333,2020 Toyota RAV4,2020-04-12,2024-01-08,4100,0.75,Family customer - interested in upgrades
+
